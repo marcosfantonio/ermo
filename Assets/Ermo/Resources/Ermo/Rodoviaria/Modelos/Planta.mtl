@@ -1,0 +1,17 @@
+newmtl vaso
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_vaso.png
+
+newmtl terra
+Kd 0.200 0.120 0.080
+Ka 0 0 0
+Ks 0 0 0
+
+newmtl folha
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_folha.png
+

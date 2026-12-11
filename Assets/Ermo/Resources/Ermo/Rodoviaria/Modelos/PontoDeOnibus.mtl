@@ -1,0 +1,36 @@
+newmtl fachada
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_fachada.png
+
+newmtl forro
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_forro.png
+
+newmtl laje_metal
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_laje_metal.png
+
+newmtl claraboia
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_claraboia.png
+
+newmtl pilar
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_pilar.png
+
+newmtl plataforma
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_plataforma.png
+

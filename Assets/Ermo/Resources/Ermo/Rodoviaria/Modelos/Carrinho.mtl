@@ -1,0 +1,15 @@
+newmtl azul
+Kd 0.100 0.250 0.600
+Ka 0 0 0
+Ks 0 0 0
+
+newmtl metal
+Kd 0.600 0.620 0.660
+Ka 0 0 0
+Ks 0 0 0
+
+newmtl tire
+Kd 0.080 0.080 0.090
+Ka 0 0 0
+Ks 0 0 0
+

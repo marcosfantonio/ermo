@@ -1,0 +1,10 @@
+newmtl plastico
+Kd 0.120 0.300 0.750
+Ka 0 0 0
+Ks 0 0 0
+
+newmtl metal
+Kd 0.550 0.570 0.600
+Ka 0 0 0
+Ks 0 0 0
+

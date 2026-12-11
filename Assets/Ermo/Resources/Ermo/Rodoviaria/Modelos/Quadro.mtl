@@ -1,0 +1,12 @@
+newmtl moldura
+Kd 1.000 0.850 0.450
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_madeira.png
+
+newmtl tela
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_quadro.png
+

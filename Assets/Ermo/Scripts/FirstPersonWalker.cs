@@ -59,9 +59,24 @@ namespace Ermo
             Cursor.visible = !locked;
         }
 
+        // The pointer belongs to the pause menu, nowhere else. Re-asserting
+        // this every frame also fixes the editor case where the Game view
+        // loses and regains focus: the OS cursor used to stay visible over
+        // the game until the pause menu was opened and closed again.
+        private void KeepCursorInGameplay()
+        {
+            if (MenuOpen)
+            {
+                if (Cursor.lockState != CursorLockMode.None || !Cursor.visible) LockCursor(false);
+                return;
+            }
+            if (Cursor.lockState != CursorLockMode.Locked || Cursor.visible) LockCursor(true);
+        }
+
         private void Update()
         {
             if (settings == null) return;
+            KeepCursorInGameplay();
             LookDeltaDegrees = Vector2.zero;
             float wakeProgress = Mathf.Clamp01((Time.unscaledTime - wakeStartedAt) / WakeDuration);
             float wakeEase = wakeProgress * wakeProgress * (3f - 2f * wakeProgress);
@@ -162,7 +177,13 @@ namespace Ermo
 
         private void OnApplicationFocus(bool focus)
         {
-            if (!focus) { MenuOpen = true; LockCursor(false); }
+            if (focus)
+            {
+                if (!MenuOpen) LockCursor(true);
+                return;
+            }
+            MenuOpen = true;
+            LockCursor(false);
         }
         private void OnDisable() => LockCursor(false);
     }

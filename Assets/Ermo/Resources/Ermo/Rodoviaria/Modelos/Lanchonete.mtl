@@ -1,0 +1,78 @@
+newmtl parede
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_parede.png
+
+newmtl pilar
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_pilar.png
+
+newmtl laje
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_laje.png
+
+newmtl forro
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_forro.png
+
+newmtl faixa
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_faixa.png
+
+newmtl telha
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_telha.png
+
+newmtl esquadria
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_esquadria.png
+
+newmtl madeira
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_madeira.png
+
+newmtl letreiro
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_letreiro.png
+
+newmtl metal
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_metal.png
+
+newmtl piso
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_piso.png
+
+newmtl persiana
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_persiana.png
+
+newmtl fechado
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_fechado.png
+

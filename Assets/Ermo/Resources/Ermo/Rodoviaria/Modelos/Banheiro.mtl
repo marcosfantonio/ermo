@@ -1,0 +1,107 @@
+newmtl laje
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_laje.png
+
+newmtl piso_banheiro
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_piso_banheiro.png
+
+newmtl parede
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_parede.png
+
+newmtl azulejo
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_azulejo.png
+
+newmtl forro
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_forro.png
+
+newmtl pilar
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_pilar.png
+
+newmtl porta
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_porta.png
+
+newmtl esquadria
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_esquadria.png
+
+newmtl laje_metal
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_laje_metal.png
+
+newmtl calcada
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_calcada.png
+
+newmtl metal
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_metal.png
+
+newmtl placa_masc
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_placa_masc.png
+
+newmtl placa_fem
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_placa_fem.png
+
+newmtl cabine
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_cabine.png
+
+newmtl louca
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_louca.png
+
+newmtl espelho
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_espelho.png
+
+newmtl emis_lampada
+Kd 1.000 0.970 0.850
+Ka 0 0 0
+Ks 0 0 0
+
+newmtl wc
+Kd 1.000 1.000 1.000
+Ka 0 0 0
+Ks 0 0 0
+map_Kd tex_wc.png
+
